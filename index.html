@@ -37,6 +37,25 @@ details p{color:var(--mute);padding-left:1.6rem}
 dl{display:grid;grid-template-columns:11rem 1fr;gap:.7rem 1rem;margin:0}
 dt{font-weight:600}dd{margin:0;color:var(--mute)}
 @media(max-width:34rem){dl{grid-template-columns:1fr;gap:0}dd{margin-bottom:.8rem}}
+
+body{line-height:1.65}
+main{max-width:64rem;padding:1.25rem}
+header{background:#10243d;color:#fff;border-radius:18px;padding:clamp(1.5rem,6vw,3.5rem)}
+header p{max-width:42rem}
+header .role{color:#8fe3c4}
+header .links{margin-top:1.5rem}
+header a{color:#fff;border:1px solid #6d86a5;border-radius:8px;padding:.5rem 1rem;text-decoration:none;overflow-wrap:anywhere}
+header a:first-child{background:#8fe3c4;border-color:#8fe3c4;color:#10243d}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1rem;margin-top:1.25rem}
+.facts p{margin:0;border-top:4px solid var(--pass);background:var(--card);padding:1rem}
+.facts b{display:block;font:800 1.5rem "Bricolage Grotesque",sans-serif}
+.run{display:grid;grid-template-columns:repeat(auto-fit,minmax(18rem,1fr));margin-top:0;background:none;border:0;gap:1rem}
+details,details:last-child{background:var(--card);border:1px solid var(--line);border-radius:10px;align-self:start}
+.job{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--pass);border-radius:10px;padding:1.2rem 1.4rem;margin-bottom:1rem}
+.job::before{display:none}
+dl{grid-template-columns:11rem 1fr;gap:1.1rem}
+dd{display:flex;flex-wrap:wrap;gap:.5rem}
+dd span{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:.15rem .7rem;color:var(--ink)}
 </style>
 </head>
 <body>
@@ -45,17 +64,18 @@ dt{font-weight:600}dd{margin:0;color:var(--mute)}
 <h1>Ramana Sadaneni</h1>
 <p class="role">QA Lead and AI Test Engineer</p>
 <p>I have spent 15+ years delivering quality across web, mobile and enterprise platforms. I lead test strategy and automation, and use AI agents to speed up test creation and failure triage.</p>
-<p class="links"><a href="mailto:ramana.qa7@gmail.com">ramana.qa7@gmail.com</a></p>
+<p class="links"><a href="mailto:ramana.qa7@gmail.com">ramana.qa7@gmail.com</a><a href="https://github.com/ramana77">GitHub</a></p>
 </header>
+<div class="facts"><p><b>15+ years</b>Quality engineering across web, mobile and enterprise</p><p><b>AI test engineering</b>Agentic workflows, RAG and LLM evaluation</p><p><b>Built from scratch</b>Automation frameworks at VodafoneThree, Royal Mail and Sainsbury’s</p></div>
 
 <h2>What I do</h2>
 <div class="run">
 <details open><summary>Agentic QA workflows</summary><p>LangChain and LangGraph workflows for test generation, execution and failure triage, using stateful graphs with human-in-the-loop checkpoints.</p></details>
-<details><summary>RAG for testing teams</summary><p>RAG and Agentic RAG pipelines that ground agents in requirements, API specs and existing test suites, with an Agent Chat UI for engineers.</p></details>
-<details><summary>Testing AI applications</summary><p>Ragas evaluation of faithfulness, relevance and context accuracy. Led GitHub Copilot adoption for Playwright, Appium and API scripts.</p></details>
-<details><summary>Web and API automation</summary><p>A Playwright and Cucumber framework built from scratch, with API suites running in Azure DevOps pipelines.</p></details>
-<details><summary>Mobile automation</summary><p>Appium and WebDriverIO for Android and iOS, including end-to-end and network-condition testing.</p></details>
-<details><summary>Team leadership</summary><p>Mentoring automation engineers, aligning QA priorities and reviewing coverage across releases.</p></details>
+<details open><summary>RAG for testing teams</summary><p>RAG and Agentic RAG pipelines that ground agents in requirements, API specs and existing test suites, with an Agent Chat UI for engineers.</p></details>
+<details open><summary>Testing AI applications</summary><p>Ragas evaluation of faithfulness, relevance and context accuracy. Led GitHub Copilot adoption for Playwright, Appium and API scripts.</p></details>
+<details open><summary>Web and API automation</summary><p>A Playwright and Cucumber framework built from scratch, with API suites running in Azure DevOps pipelines.</p></details>
+<details open><summary>Mobile automation</summary><p>Appium and WebDriverIO for Android and iOS, including end-to-end and network-condition testing.</p></details>
+<details open><summary>Team leadership</summary><p>Mentoring automation engineers, aligning QA priorities and reviewing coverage across releases.</p></details>
 </div>
 
 <h2>Experience</h2>
@@ -65,13 +85,7 @@ dt{font-weight:600}dd{margin:0;color:var(--mute)}
 <div class="job"><h3>Earlier testing roles</h3><p class="when">December 2011 to December 2015</p><p>Cinime (Mobile QA), Zoopla (Mobile Tester), Wiggle and Xerox (Software Tester).</p></div>
 
 <h2>Skills</h2>
-<dl>
-<dt>Automation</dt><dd>Playwright, Selenium, Cypress, Appium, WebDriverIO, Cucumber/BDD, SpecFlow</dd>
-<dt>AI testing</dt><dd>LangChain, LangGraph, AutoGen, MCP, Ragas, LLM/RAG evaluation, GitHub Copilot</dd>
-<dt>Languages</dt><dd>Java, JavaScript, Python</dd>
-<dt>Delivery and cloud</dt><dd>Azure DevOps, CI/CD, Docker, Azure Cosmos DB, Azure Service Bus, Agile Scrum</dd>
-<dt>Tools</dt><dd>Postman, BrowserStack, TestRail, HP ALM, Quality Center</dd>
-</dl>
+<dl><dt>AI testing and agents</dt><dd><span>AI testing</span><span>Agentic workflows</span><span>RAG</span><span>Agentic RAG</span><span>LLM/RAG evaluation</span><span>Ragas</span><span>LangChain</span><span>LangGraph</span><span>AutoGen</span><span>MCP</span><span>GitHub Copilot</span></dd><dt>Test automation</dt><dd><span>Playwright</span><span>Selenium</span><span>Cypress</span><span>Appium</span><span>WebDriverIO</span><span>API automation</span><span>Page Factory</span><span>TestNG</span></dd><dt>BDD</dt><dd><span>Cucumber</span><span>SpecFlow</span></dd><dt>Mobile</dt><dd><span>Android</span><span>iOS</span><span>Xamarin</span><span>Zebra TC75 devices</span><span>Network-condition testing</span></dd><dt>Languages and frameworks</dt><dd><span>Java</span><span>JavaScript</span><span>Python</span><span>Spring Framework</span></dd><dt>DevOps and cloud</dt><dd><span>Azure DevOps</span><span>CI/CD</span><span>Docker</span><span>Azure Cosmos DB</span><span>Azure Service Bus</span></dd><dt>Tools</dt><dd><span>Postman</span><span>BrowserStack</span><span>TestRail</span><span>HP ALM</span><span>Quality Center</span></dd><dt>Ways of working</dt><dd><span>Agile Scrum</span><span>Test strategy</span><span>Test planning</span><span>Team leadership</span><span>Mentoring</span></dd></dl>
 
 <h2>Education and certifications</h2>
 <p>B.Tech in Computer Science, JNTU, 2005</p>
